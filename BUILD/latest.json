@@ -2,7 +2,7 @@
   "versionCode": 67,
   "versionName": "0.2.1",
   "commit": "7dd398a",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/main/BUILD/kinogo-ng-0.2.1.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/249dea24cef4f39b9751076c326d3f5fb7cc8e0d/BUILD/kinogo-ng-0.2.1.apk",
   "sizeBytes": 3904225,
   "sha256": "30ee9cae63ebf53d961c01600834c665c6c40026a194137b20f49d6a66f06bec",
   "notes": "Поиск снова слушается пульта после голосового ввода. Если голосовой ввод с кнопки микрофона на пульте не срабатывал, курсор потом сам выскакивал из строки поиска в меню, и казалось, что пульт не работает. Теперь курсор остаётся там, куда вы его поставили.",
