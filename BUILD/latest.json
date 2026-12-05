@@ -2,7 +2,7 @@
   "versionCode": 70,
   "versionName": "0.2.2",
   "commit": "34d1120",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/main/BUILD/kinogo-ng-0.2.2.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/54fd7337087efe89bb3909e9e1ff094aa7f9b0b1/BUILD/kinogo-ng-0.2.2.apk",
   "sizeBytes": 3904197,
   "sha256": "4afc22e9db11d02f48050d127c760bf3dbf0feafe18180008c4ae57d6623bbf5",
   "notes": "На экране входа поле теперь называется просто «Логин»: сайт пускает только по логину, вход по e-mail не работает.",
