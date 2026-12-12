@@ -2,7 +2,7 @@
   "versionCode": 75,
   "versionName": "0.2.4",
   "commit": "9c27726",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/main/BUILD/kinogo-ng-0.2.4.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/768dcafa0ce619dd5b6f5ce543b32474376b4982/BUILD/kinogo-ng-0.2.4.apk",
   "sizeBytes": 3935829,
   "sha256": "d4950c7b506961ac8fbe87d1c0b31ae9f04cb63dd3b95ffb521f32e87ee34273",
   "notes": "Во время просмотра кнопка «Назад» сначала прячет панель управления, и фильм продолжает идти; выход к карточке — вторым нажатием.",
