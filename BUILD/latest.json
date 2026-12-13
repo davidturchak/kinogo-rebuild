@@ -2,7 +2,7 @@
   "versionCode": 81,
   "versionName": "0.2.5",
   "commit": "93de4d4",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/main/BUILD/kinogo-ng-0.2.5.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/fc92cf05a42df5038a116eac9b74695cb3e0a625/BUILD/kinogo-ng-0.2.5.apk",
   "sizeBytes": 3953165,
   "sha256": "471678c7d492bb4782ca917cc9e66bbd0dfc2668164fce68360d141a4ed13b50",
   "notes": "Главную можно настроить: в Настройках, пункт «Главная: подборки», выберите, какие подборки показывать («Продолжить просмотр», «Новинки», «ТОП за 3 дня», «Новые серии»), и стрелками поменяйте их порядок. Хотя бы две подборки остаются всегда. В Настройках у каждого пункта появилась иконка — глобус у зеркала, снежинка у новогоднего оформления, микрофон у голосового поиска и так далее, — чтобы нужный пункт находился с одного взгляда.",
