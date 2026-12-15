@@ -2,7 +2,7 @@
   "versionCode": 84,
   "versionName": "0.2.6",
   "commit": "28835d5",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/main/BUILD/kinogo-ng-0.2.6.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/c154bde4cc457e8ca04e8aa13f95c7b32a2fa6bc/BUILD/kinogo-ng-0.2.6.apk",
   "sizeBytes": 3953161,
   "sha256": "880fbf2ebe49161af2ad1a86f1d9eccf00701c7faa9d3eebaef23e0b3c57bd71",
   "notes": "На постерах сериалов в правом верхнем углу появился значок — сразу видно, где сериал, а где фильм.",
