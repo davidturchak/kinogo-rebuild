@@ -2,7 +2,7 @@
   "versionCode": 88,
   "versionName": "0.2.7",
   "commit": "21c0278",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/main/BUILD/kinogo-ng-0.2.7.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/7af1be770b35918c63760b85c8dceb4a773e7546/BUILD/kinogo-ng-0.2.7.apk",
   "sizeBytes": 3953293,
   "sha256": "b058b109aabb30d49436c29b9f0ced0f7c400c3f1cb6667aae5069caa85f0897",
   "notes": "Если у сезона есть дополнительный выпуск под номером 0 (например, у «Айда!»), он теперь называется «Спецвыпуск» и стоит в конце списка серий, а не в начале — серии идут с первой.",
