@@ -2,7 +2,7 @@
   "versionCode": 91,
   "versionName": "0.2.8",
   "commit": "739cbcd",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/main/BUILD/kinogo-ng-0.2.8.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/2c057023db53e144d1373b508e7ccca2deb22599/BUILD/kinogo-ng-0.2.8.apk",
   "sizeBytes": 3953293,
   "sha256": "9489dbd6fb57cb5a93fefbebc97b9c7e6961dc9bc78fdcd2301a6b16116e34ee",
   "notes": "Настройки на телефоне больше не выглядят «нарезанными»: значение пункта теперь стоит под названием, а не сбоку, и названия с описаниями занимают всю ширину карточки, без переносов посреди слова. На телевизоре и планшете всё как прежде.",
