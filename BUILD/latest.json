@@ -2,7 +2,7 @@
   "versionCode": 100,
   "versionName": "0.2.10",
   "commit": "5887c2e",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/main/BUILD/kinogo-ng-0.2.10.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/0133b94be12a1ef5abc6ecb69cab9c5fbbe007b7/BUILD/kinogo-ng-0.2.10.apk",
   "sizeBytes": 3972121,
   "sha256": "d8126b0d211381c69dc37227ebf1b5c77dfa4f162638ed0bd414fae3b3ab8d0a",
   "notes": "В Настройках новый переключатель «Главная: баннер»: можно убрать большую карточку новинки вверху Главной — тогда Главная сразу начинается с подборок. Включить обратно можно там же, перезапуск не нужен.",
