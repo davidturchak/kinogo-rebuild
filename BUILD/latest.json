@@ -2,7 +2,7 @@
   "versionCode": 104,
   "versionName": "0.2.11",
   "commit": "bf02bcc",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/main/BUILD/kinogo-ng-0.2.11.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/191d097e87851a5c54dbb4e7f3b3d5fc6e329cd1/BUILD/kinogo-ng-0.2.11.apk",
   "sizeBytes": 3972121,
   "sha256": "93e97b702ff3eaae577488c8c6910cf9013fbb573b9fd6610441c9bb5e140bd2",
   "notes": "На постерах сериалов число серий теперь совпадает с тем, что есть внутри: раньше подпись могла отставать (например, у «Тяжёлый люкс» было «1-6», хотя серий уже 7).",
