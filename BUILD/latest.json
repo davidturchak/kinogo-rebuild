@@ -1,12 +1,19 @@
 {
-  "versionCode": 100,
-  "versionName": "0.2.10",
-  "commit": "5887c2e",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/0133b94be12a1ef5abc6ecb69cab9c5fbbe007b7/BUILD/kinogo-ng-0.2.10.apk",
+  "versionCode": 104,
+  "versionName": "0.2.11",
+  "commit": "bf02bcc",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/kinogo-rebuild/main/BUILD/kinogo-ng-0.2.11.apk",
   "sizeBytes": 3972121,
-  "sha256": "d8126b0d211381c69dc37227ebf1b5c77dfa4f162638ed0bd414fae3b3ab8d0a",
-  "notes": "В Настройках новый переключатель «Главная: баннер»: можно убрать большую карточку новинки вверху Главной — тогда Главная сразу начинается с подборок. Включить обратно можно там же, перезапуск не нужен.",
+  "sha256": "93e97b702ff3eaae577488c8c6910cf9013fbb573b9fd6610441c9bb5e140bd2",
+  "notes": "На постерах сериалов число серий теперь совпадает с тем, что есть внутри: раньше подпись могла отставать (например, у «Тяжёлый люкс» было «1-6», хотя серий уже 7).",
   "changelog": [
+    {
+      "versionCode": 104,
+      "versionName": "0.2.11",
+      "notes": [
+        "На постерах сериалов число серий теперь совпадает с тем, что есть внутри: раньше подпись могла отставать (например, у «Тяжёлый люкс» было «1-6», хотя серий уже 7)."
+      ]
+    },
     {
       "versionCode": 100,
       "versionName": "0.2.10",
